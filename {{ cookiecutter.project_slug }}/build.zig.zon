@@ -9,7 +9,7 @@
         "build.zig.zon",
         "src",
         "cart.wasmp",
-        "README.md"
+        "README.md",
         ".gitignore"
     },
 }
